@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANJU's Loan Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="homepage.css" />
+  <style> </style>
+</head>
+<body>
+
+  <div class="logo-container">
+    <img src="logo2.png" class="logo" alt="logo" />
+  </div>
+
+  <header>
+    ANJU's LOAN SERVICE
+  </header>
+
+  <div class="quote">
+    <p>Helping You Move Forward Financially</p>
+  </div>
+
+  <div class="hero">
+    <h1>Get Your Instant Loan <br><span>in Minutes</span></h1>
+    <p>Fast, secure, and hassle-free loan applications with competitive rates. Your financial goals are just one click away.</p>
+    <div class="buttons">
+      <button onclick="document.getElementById('loan-form').scrollIntoView({ behavior: 'smooth' });">Click Here To Proceed</button>
+    </div>
+  </div>
+
+  <section class="features">
+    <h2>Why Choose <br>ANJU's Loan Service?</h2>
+    <p>We're committed to making your loan experience simple, fast, and transparent</p>
+    <br>
+    <hr>
+    <div class="feature-item">
+      <i class="fas fa-clock"></i>
+      <h3>Fast Approval</h3>
+      <p>Get approved in as little as 15 minutes with our streamlined process</p>
+    </div>
+    <div class="feature-item">
+      <i class="fas fa-dollar-sign"></i>
+      <h3>Competitive Rates</h3>
+      <p>We offer some of the lowest interest rates in the market</p>
+    </div>
+  </section>
+
+  <hr>
+
+  <section class="form-section" id="loan-form">
+    <h2>Apply For Your Loan</h2>
+    <p style="text-align:center; font-size: 0.85rem; color:#666;">Secure application with instant pre-approval</p>
+
+    <h3 style="margin-top:1.5rem;">Applicant's Information</h3>
+
+    <form id="loanForm">
+
+      <!-- Workaround for date input placeholder -->
+      <input type="text" id="fname" placeholder="First Name" required />
+      <input type="text" id="lname" placeholder="Last Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="number" id="mphone" placeholder="Momo Number" required />
+
+      <select id="type1" required>
+        <option value="">Momo Network</option>
+        <option>MTN</option>
+        <option>TELECEL</option>
+        <option>AIRTEL-TIGO</option>
+      </select>
+
+      <input type="number" id="amount" placeholder="Loan Amount (GHS)" required oninput="calculateInterest()" />
+      <textarea id="interest" readonly placeholder="20% Interest will appear here"></textarea>
+      <input type="text" id="income" placeholder="Total Amount Payable" readonly />
+
+      <select id="type" required>
+        <option value="">Select loan type</option>
+        <option>Personal Loan</option>
+        <option>Business Loan</option>
+      </select>
+
+      <br><hr>
+
+      <h3 style="margin-top:2rem;">Guarantor's Information</h3>
+      <input type="text" id="gname" placeholder="Guarantor's Full Name" required />
+      <input type="number" id="gphone" placeholder="Guarantor's Phone Number" required />
+      <input type="text" id="gaddress" placeholder="Guarantor's Address" required />
+      <input type="text" id="grelationship" placeholder="Relationship" required />
+
+      <button type="button" class="whatsapp-button" onclick="sendViaWhatsApp()">Request Now</button>
+    </form>
+  </section>
+
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <div class="footer-top">
+      <a href="index.html" class="homepage-button">🏠 Go to Homepage</a>
+    </div>
+
+    <div class="footer-logo">
+      <h2>ANJU's <span>LOAN SERVICE</span></h2>
+      <p>Fast Approval, Stress-Free Loans.</p>
+    </div>
+
+    <div class="footer-contact">
+      <p><i class="fas fa-phone-alt"></i> 0553540481</p>
+      <p><i class="fas fa-envelope"></i> anjusloanservice553@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+    </div>
+
+    <div class="footer-socials">
+      <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+      <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 <strong>ANJU's Loan Service</strong> | All rights reserved.</p>
+  
+       <small>DESIGNED & BUILT BY <strong>RBM_ANJUBLAXX</strong> – CEO OF <span class="brand">ANJU's GRAPHICS</span></small>
+<p><b>THE SKY IS THE LIMIT</b></p>
+    </div>
+
+  </div>
+</footer>
+
+
+<script src="javascript.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
